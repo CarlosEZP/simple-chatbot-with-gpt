@@ -1,2 +1,10 @@
-# simple-chatbot-with-gpt
-A simple chatbot project to training integration with Open AI Chat GTP
+# Chatbot com Chat GPT
+Um simples chatbot para treinar a integração com o Chat GPT da Open AI
+
+## Como rodar o programa
+* Necessário ter uma chave da API da Open IA. Suas chaves estão aqui: https://platform.openai.com/settings/organization/api-keys
+* Essa chave deve estar salva como uma variável de ambiente no seu sistema com o nome "OPENAI_API_KEY".
+* Necessário ter o node.js instalado no seu sistema. Você pode baixar aqui: https://nodejs.org/en/download
+* Clone esse repositório e abra-o no terminal.
+* Digite "npm install" para instalar as dependências e depois "node run" para executar o programa.
+* Acesse o programa em: http://localhost:3000
