@@ -8,3 +8,7 @@ Um simples chatbot para treinar a integração com o Chat GPT da Open AI
 * Clone esse repositório e abra-o no terminal.
 * Digite "npm install" para instalar as dependências e depois "node run" para executar o programa.
 * Acesse o programa em: http://localhost:3000
+
+
+https://github.com/user-attachments/assets/a954db01-a27e-4766-863e-97f47a7c0922
+
